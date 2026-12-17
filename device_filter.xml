@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Пустой фильтр = реагировать на любое USB-устройство.
+         Чтобы срабатывать только на ваш тепловизор, узнайте VID/PID
+         (adb shell lsusb) и подставьте vendor-id / product-id в десятичном виде -->
+    <usb-device />
+</resources>
